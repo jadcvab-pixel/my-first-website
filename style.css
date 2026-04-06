@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #026613;
+}
+
+p {
+  font-size: 18px;
+  color: #fd5b10;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #02ca66;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #155ab6;
+}
+/* Sections spacing at style */
+section {
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 600px;
+  background-color: rgb(175, 255, 175);
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* Section titles */
+section h2 {
+  color: #2b8502;
+  margin-bottom: 15px;
+}
+
+/* Lists in Skills */
+section ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Section paragraphs */
+section p {
+  font-size: 20px;
+  color: #015358;
+  line-height: 1.5;
+}
